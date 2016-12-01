@@ -23,7 +23,9 @@
 ## Tag and deploy
 - Make an empty commit: `git commit --allow-empty -m 'RLS: v0.1.1'`
 - Tag the commit using an annotated tag. `git tag -a v0.1.1 -m "Version 0.1.1"`
-- Push the tag! `git push --tags https://github.com/pydata/pandas.git master`
+- Push commits `git push`
+- Push the tag! `git push --tags`
+- Create new release at https://github.com/matthewgilbert/pdblp/releases, add CHANGELOG into release notes
 - Release to PyPI: 
 
 
