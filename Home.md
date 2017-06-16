@@ -5,7 +5,7 @@
 - Update CHANGELOG with summary, commit
 
 ## Test
-- Create a test environment:
+- Create a test environment, e.g.:
 ```
 conda create -n "pdblp_0.1.1-test" pandas sphinx
 conda install -n "pdblp_0.1.1-test" -c conda-forge pyparsing=2.2.0
@@ -19,18 +19,18 @@ conda install -n "pdblp_0.1.1-test" -c conda-forge pyparsing=2.2.0
 - Deploy using `make github`
 
 ## Test PyPI
-- Bump `pdblp/_version.py` and commit: `git commit -m 'Updated _version.py for upcoming release'`
-- Append `-dev` to `__version__` in `_version.py`
+- Bump `__version__` and append `-dev` in `_version.py`
 - Test submission to PyPI: `python setup.py sdist upload -r pypitest`
+- Pip install package into conda environment, e.g. `pip install -i https://testpypi.python.org/pypi pdblp==0.1.1-dev`
 - Remove `-dev` from `__version__` in `_version.py`
-- Pip install package into pdblp_0.1.1-test: `pip install -i https://testpypi.python.org/pypi pdblp==0.1.1-dev`
+- Commit: `git commit -m 'Updated _version.py for upcoming release'`
 
 ## Tag and deploy
-- Make an empty commit: `git commit --allow-empty -m 'RLS: v0.1.1'`
-- Tag the commit using an annotated tag. `git tag -a v0.1.1 -m "Version 0.1.1"`
+- Make an empty commit, e.g. `git commit --allow-empty -m 'RLS: v0.1.1'`
+- Tag the commit using an annotated tag, e.g. `git tag -a v0.1.1 -m "Version 0.1.1"`
 - Push commits `git push`
 - Push the tag! `git push --tags`
-- Create new release at https://github.com/matthewgilbert/pdblp/releases, add CHANGELOG into release notes
+- Create new release at https://github.com/matthewgilbert/pdblp/releases, copy CHANGELOG into release notes
 - Release to PyPI: 
 
 
