@@ -2,9 +2,14 @@
 
 - Ensure working directory is clean
 - Check pep8: `make lint`
+- Update CHANGELOG with summary, commit
 
 ## Test
-- Create a test environment: `conda create -n "pdblp_0.1.1-test" pandas sphinx`
+- Create a test environment:
+```
+conda create -n "pdblp_0.1.1-test" pandas sphinx
+conda install -n "pdblp_0.1.1-test" -c conda-forge pyparsing=2.2.0
+```
 - Activate the environment: `source activate pdblp_0.1.1-test`
 - Run tests: `make test`
 
