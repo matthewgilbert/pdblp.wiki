@@ -23,7 +23,7 @@ conda install -n "pdblp_0.1.1-test" -c conda-forge pyparsing=2.2.0
 - Test submission to PyPI: `python setup.py sdist upload -r pypitest`
 - Pip install package into conda environment, e.g. `pip install -i https://testpypi.python.org/pypi pdblp==0.1.1-dev`
 - Remove `-dev` from `__version__` in `_version.py`
-- Commit: `git commit -m 'Updated _version.py for upcoming release'`
+- Commit: `git commit -m 'Update version to BLANK for upcoming release'`
 
 ## Tag and deploy
 - Make an empty commit, e.g. `git commit --allow-empty -m 'RLS: v0.1.1'`
